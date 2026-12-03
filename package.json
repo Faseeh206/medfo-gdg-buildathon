@@ -1,0 +1,18 @@
+{
+  "name": "medfo",
+  "version": "2.4.0",
+  "license": "MIT",
+  "private": true,
+  "description": "Medfo - Clinical Lab Report & Medicine Explainer",
+  "scripts": {
+    "setup": "node scripts/project.mjs setup",
+    "start": "node scripts/project.mjs start",
+    "dev": "node scripts/project.mjs dev",
+    "build": "npm --prefix frontend run build",
+    "lint": "npm --prefix frontend run lint",
+    "test": "node --check scripts/project.mjs"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}

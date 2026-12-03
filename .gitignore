@@ -1,0 +1,73 @@
+# Installed dependencies and Python environments
+node_modules/
+.venv/
+.venv-*/
+venv/
+env/
+.pnp
+.pnp.js
+
+# Private configuration; retain safe templates
+.env
+.env.*
+!.env.example
+!**/.env.example
+*.pem
+*.key
+
+# Builds and tool caches
+dist/
+build/
+.next/
+.vercel/
+out/
+coverage/
+.cache/
+.vite/
+.vite-temp/
+.tmp/
+*.tsbuildinfo
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+
+# Local records, backups and verification
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.dump
+backend/.audit/
+verification/
+.cleanup-backup/
+.handoff-check/
+
+# Personal tools and editor state
+.agents/
+.codex/
+.vscode/
+.idea/
+skills-lock.json
+
+# Logs and operating-system files
+# Video intermediates and the portable encoder stay local.
+brag-output*/work/
+.taste-skill/
+brag-output/
+
+*.log
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+Thumbs.db
